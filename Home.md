@@ -1,7 +1,6 @@
 ## Instagram Clone Wiki
 ​
 ### Feature List
-​
 1. Images
     - Create
     - Read
@@ -25,7 +24,6 @@
 7. BONUS: Direct Messaging: 
 ​
 ### Backend Routes
-​
 - Session 
     - POST /api/session -- Login User
     - DELETE /api/session -- Logout User
@@ -51,7 +49,6 @@
     - DELETE /api/follows/:followId -- Delete Follow
 ​
 ### Frontend Routes
-​
 - / - Login/Feed
 - /register - Register
 - /:username - Profile
